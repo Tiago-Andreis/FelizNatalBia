@@ -1,17 +1,17 @@
-:root {
-  --bg: #fff8f6;
-  --card: #ffffff;
-  --texto: #242126;
-  --texto-suave: #665e69;
-  --borda: #f0e3e0;
-  --destaque: #d94e67;
-  --destaque-hover: #be3d55;
-  --destaque-suave: #ffeef1;
+root {
+  --bg: #fff0f6;            /* fundo rosa clarinho */
+  --card: #fffafd;          /* cartões branco-rosado */
+  --texto: #4a152b;         /* texto vinho/rosa escuro */
+  --texto-suave: #80435c;   /* texto secundário mauve */
+  --borda: #f5c2d9;         /* bordas rosa pastel */
+  --destaque: #c92a70;      /* botões e números em rosa vibrante */
+  --destaque-hover: #a81f5c;
+  --destaque-suave: #ffe0ee;/* caixas selecionadas e cartões abertos */
   --ok: #1f7a4d;
   --ok-bg: #e7f6ee;
   --erro: #b43c4d;
   --erro-bg: #fdecef;
-  --sombra: 0 10px 28px rgba(36, 33, 38, 0.06);
+  --sombra: 0 10px 28px rgba(180, 42, 102, 0.1);
   --raio: 20px;
 }
 
