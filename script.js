@@ -2,11 +2,11 @@
 // EDITE APENAS ESTE BLOCO PARA PERSONALIZAR O SITE
 // =======================================================
 const CONFIG = {
-  badgeHero: "Edição limitada",
-  tituloHero: "Fiz esse cantinho só pra você",
+  badgeHero: "Edição limitada de Natal 🎄",
+  tituloHero: "Feliz Natal, Bia! 🎀",
   subtituloHero:
-    "Nada exagerado, eu acho. Só um jeito diferente de dizer que eu gosto muito de você, de conversar e passar tempo contigo.",
-  textoBotaoHero: "Abrir a página",
+    "Nada exagerado, prometo, eu acho. Só um presente diferente de dizer que eu gosto muito de você, de conversar e passar tempo contigo.",
+  textoBotaoHero: "Abrir o presente",
 
   // Formato ISO com fuso horário de Brasília (-03:00)
   dataInicio: "2026-09-26T22:30:00-03:00",
@@ -63,7 +63,7 @@ const CONFIG = {
         "Umas cócegas em baixo do braço",
         "Todas as opções",
       ],
-      correta: 2,
+      correta: 6,
       feedbackAcerto: "Exato, combo completo.",
       feedbackErro: "Melhor que isso: são as todas as opções mesmo.",
     },
@@ -81,8 +81,10 @@ const CONFIG = {
   // Música do Spotify (opcional). Deixe "" para ocultar a seção.
   // No Spotify: Compartilhar -> Incorporar faixa -> copie só a URL dentro de src="..."
   spotifyEmbedUrl: "https://open.spotify.com/embed/track/6t7WriKgVszATnrdBKSUAf?utm_source=generator&si=074ffb725eeb4202",
-  spotifyTitulo: "Uma faixa que combina com a vibe daqui:",
+  spotifyTitulo: "Uma faixa que combina com a vibe daqui (ta em coreano não tenho certeza):",
 
+  spotifyEmbedUrl: "https://open.spotify.com/embed/track/00j16DuIL1HPHjjLMNcYX0?utm_source=generator&si=be1b29b77e554e47",
+  spotifyTitulo: "Uma faixa que combina com a vibe daqui (ta em coreano não tenho certeza):",
   // Opções do vale-rolê no final
   roles: [
     {
@@ -93,7 +95,7 @@ const CONFIG = {
     {
       id: "jantar",
       label: "Pizza, hambúrguer OU MACARRÃO!",
-      descricao: "Clássico que nunca falha e se qquiser eu cozinho.",
+      descricao: "Clássico que nunca falha e se quiser eu cozinho.",
     },
     {
       id: "surpresa",
