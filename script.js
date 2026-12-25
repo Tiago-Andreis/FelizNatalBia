@@ -421,7 +421,7 @@ function initConvite() {
 
 function soltarConfetes() {
   const layer = document.getElementById("confete-layer");
-  const cores = ["#d94e67", "#f6a6b2", "#f5c26b", "#59b58a", "#7f9cf5"];
+  const cores = ["#c92a70", "#f06595", "#faa2c1", "#ffd4e8", "#f5c26b"];
 
   for (let i = 0; i < 36; i++) {
     const piece = document.createElement("span");
@@ -437,7 +437,32 @@ function soltarConfetes() {
     layer.appendChild(piece);
   }
 }
+function initNeve() {
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
+  const layer = document.createElement("div");
+  layer.id = "neve-layer";
+  layer.setAttribute("aria-hidden", "true");
+  document.body.prepend(layer);
+
+  const simbolos = ["❄\uFE0E", "✦", "✧", "•"];
+  const cores = ["#e87aa8", "#f09bc0", "#d9a441", "#c92a70"];
+
+  for (let i = 0; i < 20; i++) {
+    const floco = document.createElement("span");
+    floco.className = "floco";
+    floco.textContent = simbolos[i % simbolos.length];
+    floco.style.left = `${Math.random() * 100}%`;
+    floco.style.fontSize = `${10 + Math.random() * 10}px`;
+    floco.style.color = cores[i % cores.length];
+    floco.style.setProperty("--dur", `${7 + Math.random() * 6}s`);
+    floco.style.setProperty("--delay", `-${Math.random() * 10}s`);
+    floco.style.setProperty("--desvio", `${(Math.random() - 0.5) * 80}px`);
+    layer.appendChild(floco);
+  }
+}
+
+initNeve();
 initHero();
 initContador();
 initCartoes();
