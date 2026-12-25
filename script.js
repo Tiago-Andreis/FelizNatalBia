@@ -6,7 +6,6 @@ const CONFIG = {
   tituloHero: "Feliz Natal, Bia! 🎀",
   subtituloHero:
     "Nada exagerado, prometo, eu acho. Só um presente diferente de dizer que eu gosto muito de você, de conversar e passar tempo contigo.",
-  textoBotaoHero: "Abrir o presente",
 
   // Formato ISO com fuso horário de Brasília (-03:00)
   dataInicio: "2026-09-26T22:30:00-03:00",
@@ -125,7 +124,6 @@ function initHero() {
   document.getElementById("hero-badge").textContent = CONFIG.badgeHero;
   document.getElementById("hero-titulo").textContent = CONFIG.tituloHero;
   document.getElementById("hero-subtitulo").textContent = CONFIG.subtituloHero;
-  document.getElementById("hero-cta").textContent = CONFIG.textoBotaoHero;
   document.getElementById("footer-assinatura").textContent = CONFIG.assinatura;
 }
 
