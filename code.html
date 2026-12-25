@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fiz uma coisinha pra você</title>
+
+  <!-- Preview ao enviar o link no WhatsApp/Instagram -->
+  <meta property="og:title" content="Fiz uma coisinha pra você">
+  <meta property="og:description" content="Abre rapidinho quando tiver um minuto.">
+  <meta property="og:type" content="website">
+
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <div id="confete-layer" aria-hidden="true"></div>
+
+  <main class="container">
+    <!-- Apresentação -->
+    <section id="hero" class="card hero">
+      <span id="hero-badge" class="badge"></span>
+      <h1 id="hero-titulo"></h1>
+      <p id="hero-subtitulo" class="subtexto"></p>
+      <a id="hero-cta" class="btn btn-primario" href="#contador"></a>
+    </section>
+
+    <!-- Contador -->
+    <section id="contador" class="card">
+      <h2 id="contador-titulo"></h2>
+      <div class="contador-grid" aria-live="off">
+        <div class="tempo-box">
+          <strong id="dias">0</strong>
+          <span>dias</span>
+        </div>
+        <div class="tempo-box">
+          <strong id="horas">00</strong>
+          <span>horas</span>
+        </div>
+        <div class="tempo-box">
+          <strong id="minutos">00</strong>
+          <span>min</span>
+        </div>
+        <div class="tempo-box">
+          <strong id="segundos">00</strong>
+          <span>seg</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cartões clicáveis -->
+    <section id="motivos" class="card">
+      <h2>Algumas coisas que eu gosto</h2>
+      <p class="dica">Toca em cada cartão para abrir.</p>
+      <div id="cartoes-grid" class="cartoes-grid"></div>
+    </section>
+
+    <!-- Mini Quiz -->
+    <section id="quiz" class="card">
+      <div class="quiz-topo">
+        <h2>Mini quiz rápido</h2>
+        <span id="quiz-progresso" class="pill"></span>
+      </div>
+
+      <div id="quiz-card">
+        <p id="quiz-pergunta" class="quiz-pergunta"></p>
+        <div id="quiz-opcoes" class="quiz-opcoes"></div>
+        <p id="quiz-feedback" class="quiz-feedback" aria-live="polite" hidden></p>
+        <button id="quiz-proximo" class="btn btn-primario" type="button" hidden>
+          Próxima pergunta
+        </button>
+      </div>
+
+      <div id="quiz-resultado" class="quiz-resultado" hidden>
+        <p id="quiz-placar" class="placar"></p>
+        <p id="quiz-mensagem-final" class="subtexto"></p>
+        <button id="quiz-reiniciar" class="btn btn-secundario" type="button">
+          Jogar de novo
+        </button>
+      </div>
+    </section>
+
+    <!-- Galeria opcional -->
+    <section id="galeria" class="card" hidden>
+      <h2>Uns registros bons</h2>
+      <div id="galeria-grid" class="galeria-grid"></div>
+    </section>
+
+    <!-- Música opcional (Spotify) -->
+    <section id="musica" class="card" hidden>
+      <h2>Para ouvir junto</h2>
+      <p id="musica-titulo" class="subtexto"></p>
+      <button id="musica-btn" class="btn btn-secundario" type="button">
+        Carregar música do Spotify
+      </button>
+      <div id="musica-container" class="musica-container" hidden></div>
+    </section>
+
+    <!-- Convite / Vale-rolê -->
+    <section id="convite" class="card">
+      <h2>E aí, qual vai ser o próximo?</h2>
+      <p class="subtexto">Escolhe uma opção que eu já levo em conta:</p>
+      <div id="roles-grid" class="roles-grid"></div>
+
+      <button id="btn-confirmar" class="btn btn-primario btn-largo" type="button">
+        Fechado, quero esse!
+      </button>
+      <p id="convite-aviso" class="aviso" aria-live="polite" hidden></p>
+
+      <div id="convite-resposta" class="resposta-box" hidden>
+        <p id="convite-texto"></p>
+        <div class="acoes-resposta">
+          <button id="btn-copiar" class="btn btn-secundario" type="button">
+            Copiar mensagem
+          </button>
+          <a id="btn-whatsapp" class="btn btn-primario" href="#" target="_blank" rel="noopener noreferrer" hidden>
+            Mandar no WhatsApp
+          </a>
+        </div>
+        <span id="copiar-status" class="dica" aria-live="polite"></span>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p id="footer-assinatura"></p>
+    </footer>
+  </main>
+</body>
+</html>
