@@ -22,7 +22,7 @@ const CONFIG = {
     {
       titulo: "Cartão 02",
       frente: "Toca aqui",
-      verso: "Fico feliz com as conversas aleatórias, reclamações ou vídeos onde você não fala nada apenas lota de informação.",
+      verso: "Fico feliz com as conversas aleatórias, reclamações, vendo você fazendo as unhas, comendo ou até em vídeos onde você não fala nada apenas lota de informação sem palavra nenhuma no vídeo.",
     },
     {
       titulo: "Cartão 03",
@@ -32,7 +32,7 @@ const CONFIG = {
     {
       titulo: "Cartão 04",
       frente: "Toca aqui",
-      verso: "Spoiler: essa página também serve como desculpa oficial para se encontrar de novo.",
+      verso: "Spoiler: essa página também serve como desculpa oficial para se encontrar de novo depois de hoje.",
     },
   ],
 
@@ -40,17 +40,17 @@ const CONFIG = {
   quiz: [
     {
       pergunta: "Qual é a chance de eu ter ficado sorrindo enquanto montava isso aqui?",
-      opcoes: ["Zero, eu sou uma muralha de ferro", "Uns 67,35%", "Muito alta"],
+      opcoes: ["Zero, eu sou uma muralha de ferro sem emoções", "Uns 67,35%", "Provavelmente estou sorrindo até agora na verdade KKKKK"],
       correta: 2,
       feedbackAcerto: "Acertou. E eu ainda conferi se ficou bom no celular.",
       feedbackErro: "Subestimou demais, era bem alta mesmo.",
     },
     {
       pergunta: "Quando a gente sai, qual é a melhor parte?",
-      opcoes: ["A comida", "VOCÊ", "Ir embora cedo"],
+      opcoes: ["Os lugares", "A Beatriz Martins Melchioretto ", "Ir embora cedo KKKKK", "Suas unhas", "A comida"],
       correta: 1,
-      feedbackAcerto: "Resposta correta. A comida é bônus.",
-      feedbackErro: "Quase, mas você estar lá sempre ganha.",
+      feedbackAcerto: "Resposta correta. Suas unhas já fazem parte do 'você'.",
+      feedbackErro: "Quase, mas você é o que mais importa.",
     },
     {
       pergunta: "O que acontece se você disser sim pro próximo convite ali embaixo?",
@@ -60,12 +60,12 @@ const CONFIG = {
         "Talvez Ganhe uns vermelhos, com todo respeito",
         "Vamos ficar conversando no carro depois",
         "Receba todo o meu carinho e atenção possível",
-        "Umas cócegas em baixo do braço",
+        "Umas cócegas que te incômodam em baixo do braço, desculpa é mais forte do que eu, mas vou parar um dia",
         "Todas as opções",
       ],
       correta: 6,
-      feedbackAcerto: "Exato, combo completo.",
-      feedbackErro: "Melhor que isso: são as todas as opções mesmo.",
+      feedbackAcerto: "É era tudo mesmo, você esta completamente certa.",
+      feedbackErro: "Passou perto, eu espero que seja tudo.",
     },
   ],
 
@@ -83,8 +83,6 @@ const CONFIG = {
   spotifyEmbedUrl: "https://open.spotify.com/embed/track/6t7WriKgVszATnrdBKSUAf?utm_source=generator&si=074ffb725eeb4202",
   spotifyTitulo: "Uma faixa que combina com a vibe daqui (ta em coreano não tenho certeza):",
 
-  spotifyEmbedUrl: "https://open.spotify.com/embed/track/00j16DuIL1HPHjjLMNcYX0?utm_source=generator&si=be1b29b77e554e47",
-  spotifyTitulo: "Uma faixa que combina com a vibe daqui (ta em coreano não tenho certeza):",
   // Opções do vale-rolê no final
   roles: [
     {
@@ -96,6 +94,14 @@ const CONFIG = {
       id: "jantar",
       label: "Pizza, hambúrguer OU MACARRÃO!",
       descricao: "Clássico que nunca falha e se quiser eu cozinho.",
+    },
+    { id: "filminho",
+      label: "Qualquer um que você queira",
+      descricao: "Cinema, em casa, no celular onde for e se quiser você pode fazer crochê e ter o Orlando Bloom",
+    },
+    { id: "Passeio no parque",
+      label: "Esse acho díficil ser escolhido",
+      descricao: "MAAAAAs pode ser parque aqueles que tem plantas ou aqueles que tem brinquedos.... Evolution....",
     },
     {
       id: "surpresa",
