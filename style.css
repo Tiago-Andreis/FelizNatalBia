@@ -32,7 +32,7 @@ html {
 body {
   margin: 0;
   min-height: 100vh;
-  background: radial-gradient(circle at top, #ffeef1 0%, var(--bg) 42%);
+  background: radial-gradient(circle at top, #ffd4e8 0%, var(--bg) 48%);
   color: var(--texto);
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   line-height: 1.5;
@@ -138,11 +138,11 @@ p {
 .btn-secundario {
   background: var(--destaque-suave);
   color: var(--destaque);
-  border-color: #f6ccd5;
+  border-color: #f2a8c8;
 }
 
 .btn-secundario:hover {
-  background: #fde0e6;
+  background: #ffcde3;
 }
 
 .btn-largo {
@@ -220,7 +220,7 @@ p {
 
 .motivo-btn.aberto {
   background: var(--destaque-suave);
-  border-color: #f4beca;
+  border-color: #f09ec2;
 }
 
 /* Quiz */
@@ -263,8 +263,8 @@ p {
 }
 
 .quiz-opcao:hover:not(:disabled) {
-  border-color: #eab7c2;
-  background: #fff1f3;
+  border-color: #eb93ba;
+  background: #ffe4f0;
 }
 
 .quiz-opcao:disabled {
@@ -483,4 +483,45 @@ p {
   .confete {
     display: none;
   }
+  /* Detalhe natalino no topo do primeiro card */
+  .hero::before {
+    content: "🎄  ✦  🎀  ✦  🎄";
+    display: block;
+    font-size: 1.05rem;
+    margin-bottom: 10px;
+    letter-spacing: 0.15em;
+  }
+  
+  /* Neve / brilhos caindo */
+  #neve-layer {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 50;
+  }
+  
+  .floco {
+    position: absolute;
+    top: -24px;
+    user-select: none;
+    opacity: 0.7;
+    animation: nevar var(--dur, 9s) linear var(--delay, 0s) infinite;
+  }
+  
+  @keyframes nevar {
+    0% {
+      transform: translate3d(0, -10px, 0) rotate(0deg);
+    }
+    100% {
+      transform: translate3d(var(--desvio, 30px), 108vh, 0) rotate(360deg);
+    }
+  }
+  
+  @media (prefers-reduced-motion: reduce) {
+    .floco {
+      display: none;
+    }
+  }
+
 }
