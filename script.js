@@ -9,7 +9,7 @@ const CONFIG = {
   textoBotaoHero: "Abrir a página",
 
   // Formato ISO com fuso horário de Brasília (-03:00)
-  dataInicio: "2026-12-25T00:00:00-03:00",
+  dataInicio: "2026-09-26T22:30:00-03:00",
   tituloContador: "Desde que a nossa conversa virou parte boa do meu dia",
 
   // 4 a 6 cartões clicáveis
@@ -57,9 +57,9 @@ const CONFIG = {
       opcoes: [
         "Ganha um saida aleatória pra fazer algo",
         "Da uma risada provavelmente",
-        "talvez uns vermelhos, com todo respeito",
-        "Talvez vamos ficar conversando no carro depois",
-        "todo o meu carinho e atenção possível",
+        "Talvez Ganhe uns vermelhos, com todo respeito",
+        "Vamos ficar conversando no carro depois",
+        "Receba todo o meu carinho e atenção possível",
         "Umas cócegas em baixo do braço",
         "Todas as opções",
       ],
